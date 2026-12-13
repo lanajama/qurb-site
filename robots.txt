@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lanajama.github.io/qurb-site/sitemap.xml

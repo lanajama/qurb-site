@@ -3,19 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>قُرب</title>
+<title>قُرب: تطبيق العيلة · Qurb family app</title>
+<meta name="description" content="قُرب تطبيق للعيلة كلها: مهام ومواعيد وتذكير بالأدوية وذكريات، والكل قريب حتى لو حدا بعيد. كل محتوى العيلة مشفّر من طرف لطرف. Qurb keeps the whole family close, end-to-end encrypted.">
+<link rel="canonical" href="https://lanajama.github.io/qurb-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="قُرب Qurb">
+<meta property="og:title" content="قُرب: تطبيق العيلة · Qurb family app">
+<meta property="og:description" content="مهام ومواعيد وتذكير بالأدوية وذكريات للعيلة كلها، مشفّرة من طرف لطرف. Tasks, events, medicine reminders and memories for the whole family, end-to-end encrypted.">
+<meta property="og:url" content="https://lanajama.github.io/qurb-site/">
+<meta property="og:image" content="https://lanajama.github.io/qurb-site/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#faf7f2;color:#2b2622;line-height:1.7}
-.wrap{max-width:640px;margin:0 auto;padding:56px 24px}
-h1{font-size:40px;margin:0 0 8px}
-p{color:#6b625a;margin:0 0 28px}
-a{display:flex;align-items:center;min-height:52px;padding:0 20px;margin-bottom:12px;border-radius:14px;background:#fff;border:1px solid #e8e0d6;color:#2b2622;text-decoration:none;font-weight:600}
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ee,#151a26);--card:light-dark(#ffffff,#1e2536);--ink:light-dark(#1f2a44,#eef0f5);--mut:light-dark(#5d6577,#aab1c2);--coral:#e8735a;--sun:#f6c453;--line:light-dark(#ecdfcc,#2c3550)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Readex Pro",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding:0 max(5vw,18px)}
+h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
+a{color:var(--coral)}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.skip{position:absolute;inset-inline-start:-999px;top:8px}.skip:focus{inset-inline-start:12px;background:var(--card);padding:8px 14px;border-radius:10px;z-index:9}
+.hero{padding:clamp(36px,7vw,72px) 0 12px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.hero h1{font-size:clamp(40px,8vw,64px);font-weight:700}
+.hero p{color:var(--mut);margin:10px 0 0;font-size:19px}
+.seal{width:clamp(96px,18vw,150px)}
+.soon{display:inline-flex;align-items:center;gap:8px;margin-top:20px;min-height:46px;padding:0 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p{margin:0;color:var(--mut);font-size:15.5px}
+.who{margin-top:34px}
+.who h2,.en h2{font-size:24px}
+.who ul{margin:10px 0 0;padding-inline-start:20px}
+.lock{margin-top:30px;border:2px solid var(--coral)}
+.en{margin-top:44px;padding-top:26px;border-top:1px solid var(--line)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.links a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
+footer{padding:28px 0 44px;color:var(--mut);font-size:15px}
+footer a{color:var(--mut)}
+.mail{direction:ltr;unicode-bidi:isolate}
 </style>
 </head>
-<body><main class="wrap">
-<h1>قُرب</h1>
-<p>تطبيق للعيلة لما يكون واحد من الأهل بعيد. Qurb, a family app for when a parent lives away.</p>
-<a href="privacy/">سياسة الخصوصية · Privacy policy</a>
-<a href="delete/">حذف الحساب والمعلومات · Account deletion</a>
-</main></body>
+<body>
+<a class="skip" href="#main">تخطّى للمحتوى · Skip to content</a>
+<main id="main" class="wrap">
+  <header class="hero">
+    <div>
+      <h1>قُرب</h1>
+      <p>العيلة كلها قريبة من بعض، حتى لو حدا بعيد.</p>
+      <span class="soon" role="note">قريبًا على متجر <bdi>Google Play</bdi> ومتجر آبل</span>
+    </div>
+    <svg class="seal" viewBox="0 0 120 90" role="img" aria-label="ظرف مقفول: محتوى العيلة مشفّر">
+      <rect x="2" y="2" width="116" height="86" rx="16" fill="#1f2a44"/>
+      <path d="M8 10 60 52 112 10" fill="#2e3a5c"/>
+      <circle cx="60" cy="52" r="15" fill="#e8735a"/>
+      <rect x="54" y="50" width="12" height="11" rx="2" fill="#fbf6ee"/>
+      <path d="M56 50v-4a4 4 0 0 1 8 0v4" fill="none" stroke="#fbf6ee" stroke-width="2.4"/>
+    </svg>
+  </header>
+
+  <section class="grid" aria-label="شو بيعمل قُرب">
+    <div class="card"><h3>مهام ومواعيد</h3><p>مهام للبيت وللمدرسة وللمشتريات، ومواعيد لأي حدا بالعيلة مع تذكير قبل بيوم أو بساعة.</p></div>
+    <div class="card"><h3>تذكير بالأدوية</h3><p>بوقت كل دوا بيوصل تذكير للي بياخده وللي بيذكّروه، وزر "أخذته" بيطمّن الكل.</p></div>
+    <div class="card"><h3>ذكريات وأصوات</h3><p>صور ورسائل صوتية وقصص قبل النوم، للعيلة بس.</p></div>
+    <div class="card"><h3>لما حدا مسافر</h3><p>عدّاد للرجعة، والساعة هون وهناك، والكل بيضل بالصورة.</p></div>
+    <div class="card"><h3>ميزانية البيت</h3><p>المصاريف والفواتير لكل شهر، والكبار بيقرروا مين بيشوفها.</p></div>
+    <div class="card"><h3>الصلاة ورمضان</h3><p>تذكير بأوقات الصلاة والسحور والفطور حسب مدينتكم، بدون موقع.</p></div>
+  </section>
+
+  <section class="who">
+    <h2>لمين؟</h2>
+    <ul>
+      <li>أم وأب وولادهم، وخصوصًا لما واحد من الأهل شغله برّا.</li>
+      <li>أخت أو أخ بيرتّبوا مواعيد وأدوية أهلهم الكبار.</li>
+      <li>أي عيلة: اللي بيعمل العيلة بيصير مديرها، وبيعطي كل واحد صلاحياته.</li>
+    </ul>
+  </section>
+
+  <section class="card lock">
+    <h3>مشفّر من طرف لطرف</h3>
+    <p>كل شي بتحفظوه بيتشفّر على جوالاتكم قبل ما يطلع. السيرفر بيشوف أحرف مخربطة بس، وما حدا بيقدر يقراها، ولا حتى إحنا. ما في إعلانات ولا تتبّع.</p>
+  </section>
+
+  <nav class="links" aria-label="روابط">
+    <a href="privacy/">سياسة الخصوصية</a>
+    <a href="delete/">حذف الحساب والمعلومات</a>
+    <a class="mail" href="mailto:appqurb@gmail.com?subject=%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D9%82%D9%8F%D8%B1%D8%A8">appqurb@gmail.com</a>
+  </nav>
+
+  <section class="en" lang="en" dir="ltr">
+    <h2>Qurb, the whole family close</h2>
+    <p>Tasks, events with reminders, medicine reminders with a "Taken" button, photos, voice notes and bedtime stories, a home budget, and prayer times. Made for any family: whoever sets it up manages it and decides what each member may do. Everything is end-to-end encrypted on your phones; we cannot read it. No ads, no tracking. Coming soon to Google Play and the App Store.</p>
+    <div class="links">
+      <a href="privacy/#en">Privacy policy</a>
+      <a href="delete/#en">Account deletion</a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">قُرب · Qurb © 2026 · <a class="mail" href="mailto:appqurb@gmail.com">appqurb@gmail.com</a></div></footer>
+</body>
 </html>
